@@ -134,7 +134,7 @@ export default function PharmacieStrePage() {
                 // Redistribution dans les 4 matrices
                 for(let m=0; m < MATRICES_COUNT; m++) {
                     const colStart = m * COLS;
-                    newBoardState[m][r] = shiftedRow.slice(colStart, colStart + COLS);
+                    newBoardState[m][r] = shiftedRow.slice(colStart, colStart + COLS) as (0 | 1)[];
                 }
             }
             return newBoardState;
