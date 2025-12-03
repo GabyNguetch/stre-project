@@ -29,7 +29,7 @@ export default function PharmacieStrePage() {
   const [displayBoard, setDisplayBoard] = useState<BoardState>(createEmptyBoard()); // Ce qui est affiché (animation ou dessin)
   const [currentColor, setCurrentColor] = useState<ColorOption>(COLORS[0]);
   const [isAnimating, setIsAnimating] = useState(false);
-  const animationRef = useRef<NodeJSbz.Timeout | null>(null);
+  const animationRef = useRef<NodeJS.Timeout | null>(null);
   
   // Compteur pour l'effet de défilement
   const frameTick = useRef(0);
