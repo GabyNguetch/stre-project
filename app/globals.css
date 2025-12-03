@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+:root {
+  /* Nuances de blanc vers vert très pâle */
+  --background: #f0fdf4; 
+  --foreground: #022c22;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* Nuances vert bouteille très sombre vers noir */
+    --background: #022c22;
+    --foreground: #ecfdf5;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  antialiased: true;
+}
